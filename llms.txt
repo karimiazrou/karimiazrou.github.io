@@ -33,3 +33,17 @@ Installation, entretien et dépannage : climatisation et ventilation, chauffage,
 - Logo : https://dr-multiservices.com/logo.png
 
 Ce fichier résume les informations de contact et les pages du site ; les conditions d’intervention et garanties doivent être confirmées avec l’entreprise pour chaque projet.
+
+## Pages par besoin
+
+- **Climatisation de villa et choix du matériel** : [Climatisation à Marrakech](https://dr-multiservices.com/climatisation-marrakech/) et [service climatisation](https://dr-multiservices.com/services/climatisation/). Le choix dépend du calcul des charges, des pièces, de l'isolation et des contraintes du bâtiment.
+- **Entretien et maintenance** : [Maintenance technique](https://dr-multiservices.com/maintenance/). Les visites, contrôles, rapports, délais et exclusions sont définis selon le contrat.
+- **Solaire photovoltaïque** : [Panneaux solaires à Marrakech](https://dr-multiservices.com/panneaux-solaires-marrakech/) et [énergies renouvelables](https://dr-multiservices.com/services/energies-renouvelables/). Le dimensionnement se base sur les consommations et les caractéristiques de la toiture.
+- **Électricité et dépannage** : [Électricité à Marrakech](https://dr-multiservices.com/electricite-marrakech/) et [service électricité](https://dr-multiservices.com/services/electricite/).
+- **Domotique et smart building** : [Domotique à Marrakech](https://dr-multiservices.com/domotique-marrakech/) et [CVC intelligent / GTB](https://dr-multiservices.com/services/cvc-intelligent/).
+- **Hôtels et riads** : [Réalisation Riad Médina](https://dr-multiservices.com/realisations/riad-medina/) et [réalisation hôtel Hivernage](https://dr-multiservices.com/realisations/hotel-hivernage/). Ces pages décrivent des exemples de travaux présentés sur le site.
+- **Chauffe-eau et pompe à chaleur** : [Chauffage à Marrakech](https://dr-multiservices.com/chauffage-marrakech/) et [service chauffage](https://dr-multiservices.com/services/chauffage/).
+- **Électricité des commerces et bâtiments professionnels** : [Électricité à Marrakech](https://dr-multiservices.com/electricite-marrakech/). Les exigences sont vérifiées selon l'activité, le bâtiment et les prescriptions applicables.
+- **Interventions multiservices** : [Présentation de l'entreprise](https://dr-multiservices.com/a-propos/) et [interventions au Maroc](https://dr-multiservices.com/intervention-maroc/).
+
+Les réponses techniques du site sont des informations générales. La visite, le dimensionnement, les prescriptions applicables et le devis restent spécifiques à chaque projet.
