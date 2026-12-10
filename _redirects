@@ -1,0 +1,11 @@
+# DR MULTISERVICES — Cloudflare Pages preview redirects
+# Legacy .html URLs -> current V4 pages (Cloudflare Pages directory routes use trailing slashes)
+/contact.html /contact/ 301
+/faq.html /faq/ 301
+/climatisation.html /climatisation-marrakech/ 301
+/electricite.html /electricite-marrakech/ 301
+/chauffage.html /chauffage-marrakech/ 301
+/panneaux-solaires.html /panneaux-solaires-marrakech/ 301
+/videosurveillance.html /videosurveillance-marrakech/ 301
+/chambre-froide.html /chambre-froide-marrakech/ 301
+/domotique.html /domotique-marrakech/ 301
