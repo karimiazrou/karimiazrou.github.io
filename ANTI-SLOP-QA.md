@@ -60,7 +60,7 @@ These sections are not deleted. They remain in the source for review and can be 
 ## Phase 2 — site-wide claim and schema audit (10 December 2026)
 
 ### Inventory
-- Confirmed 38 HTML page entry points in the preview branch.
+- Confirmed 39 HTML content pages in the preview branch, excluding the 404 page.
 - Harmonized the shared top information strip on 28 pages: location, quotation-based pricing, and installation/maintenance wording replace unverified tenure, free-quote and speed promises.
 - Replaced the repeated company-age footer copy on pages containing that wording and in the shared application bundle.
 
@@ -122,3 +122,34 @@ These sections are not deleted. They remain in the source for review and can be 
 ### Current blockers
 - HP Pavilion and Workstation remain offline in ReMCP; visual browser QA, responsive rendering and no-submit contact-form testing remain pending.
 - Photo provenance, client permissions and any project-specific measurements/dates still require owner validation.
+
+
+## Phase 4 — runtime, structured-data and claim consistency audit (10 December 2026)
+
+### Runtime synchronization
+- Synchronized the homepage, About, Contact, maintenance, quotation-form and portfolio runtime bundles with their corrected static HTML.
+- Replaced the About page runtime with a neutral company overview and operating method. Removed the five unverified customer testimonials and their named attributions.
+- Replaced the portfolio gallery and detail-page runtime with illustrative technical sheets; the client-side route no longer presents unsupported before/after comparisons, project locations, project dates or client names.
+- Replaced the maintenance tier array with one generic maintenance contract whose scope and frequency are defined in the quote/contract.
+- Updated the quote-form success message so it does not promise a callback within 24 hours.
+
+### Commercial-claim cleanup
+- Removed unverified 24/7 opening/standby claims, fixed 24-hour response/quote promises, free visits/audits/quotes, fixed installation warranties and named maintenance tiers from the shared site data.
+- Removed unverified solar savings/payback figures and generic panel-lifetime promises. Solar sizing and production are now described as site- and model-dependent.
+- Replaced unsupported energy-saving percentages and blanket electrical conformity/certification claims with project-specific wording.
+- Clarified that the 20+ years statement refers to professional experience in refrigeration and HVAC, not the age of DR MULTISERVICES. The About page no longer uses an unverified founding year or company-age statistic.
+- Removed unsupported brand-partner wording from the About page; manufacturers and models are selected according to project requirements and technical documentation.
+- Replaced the homepage's stale maintenance-tier, warranty and FAQ copy with neutral service and quotation guidance.
+
+### Structured data and SEO verification
+- Repaired trailing commas introduced during schema cleanup on the homepage, Contact page and technical gallery.
+- Rechecked all 39 HTML content pages: every page has a title, meta description, canonical URL and exactly one H1.
+- All JSON-LD blocks across the 39 pages parse successfully.
+- Confirmed that the page schemas no longer contain unsupported `foundingDate`, `openingHoursSpecification`, `hoursAvailable`, `priceRange`, `numberOfEmployees`, `aggregateRating` or `Review` fields.
+- Removed the generated HowTo schema's unsupported zero-cost and 24-hour completion claims.
+- Reframed image-sitemap titles as technical illustrations rather than unverified before/after project evidence.
+
+### Remaining
+- The photos used in the technical sheets have not yet been authenticated against actual DR MULTISERVICES jobs or client permissions.
+- Visual browser QA, desktop/tablet/mobile rendering, navigation testing and no-submit form testing remain pending because both paired computers are offline in ReMCP.
+- Preview remains noindex. No deployment, production publication, DNS change, merge or paid service was performed.
