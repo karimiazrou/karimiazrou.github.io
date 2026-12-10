@@ -55,3 +55,36 @@ These sections are not deleted. They remain in the source for review and can be 
 - Confirm actual project photographs and project references before restoring the portfolio.
 - Confirm any warranty, maintenance package, emergency SLA, brand relationship and client review before restoring those sections.
 - Review all remaining service pages before applying the same copy and design system site-wide.
+
+
+## Phase 2 — site-wide claim and schema audit (10 December 2026)
+
+### Inventory
+- Confirmed 38 HTML page entry points in the preview branch.
+- Harmonized the shared top information strip on 28 pages: location, quotation-based pricing, and installation/maintenance wording replace unverified tenure, free-quote and speed promises.
+- Replaced the repeated company-age footer copy on pages containing that wording and in the shared application bundle.
+
+### Content corrections
+- Removed unverified founding-year / “20 years in business” statements from the About page and homepage.
+- Removed or qualified unsupported free audits, free visits, 24-hour quote/visit promises, 24/7 emergency-response promises, fixed installation warranties and named maintenance package tiers.
+- Replaced the maintenance page's sample name, phone number and budget with a generic project example.
+- Removed unverified electrical compliance/certificate, emergency-response and blanket warranty claims.
+- Reworded solar panel lifetime copy so it refers to the specific manufacturer/model documentation rather than a general promise.
+- Kept the logo, core palette, navigation structure and quotation-first business model.
+
+### Structured data
+- Parsed and cleaned JSON-LD blocks on the homepage, About page and relevant service/location pages.
+- Removed unverified Review / AggregateRating entries and unsupported foundingDate, employee-count, price-range and opening-hours assertions.
+- Replaced Organization / LocalBusiness descriptions that implied an unverified company history.
+- Spot-checked eight representative pages: JSON-LD parsed successfully and no Review, AggregateRating, foundingDate or numberOfEmployees fields remained in those samples.
+
+### Preview and release controls
+- Preview `_headers` remains noindex.
+- `main` branch and production DNS/custom domain remain outside this work.
+- No deployment or publication was triggered.
+- No paid service was added.
+
+### Remaining
+- Browser-based visual QA at desktop/tablet/mobile is pending: the paired HP Pavilion was listed but its remote computer session returned offline/unavailable during this phase.
+- Verify the authenticity and supporting evidence for each of the eight individual project case-study pages before restoring them to public navigation or search visibility.
+- Validate every remaining page's copy, image attribution, contact form behaviour, accessibility and SEO metadata before any production release.
