@@ -30,3 +30,10 @@ Ce dépôt contient un aperçu statique V4. Cette branche doit rester séparée 
 
 ## Retour arrière
 Le site actuel et la branche `main` restent inchangés. Supprimer le projet Cloudflare de TEST, si autorisé, n'affecte pas le site GitHub Pages. Conserver cette branche pour l'historique jusqu'à validation.
+
+
+## Corrections SEO preview — 10 décembre 2026
+- Ajout d'un fichier `_redirects` : 9 anciennes URL `.html` redirigées en 301 vers les pages V4 correspondantes ; normalisation des variantes avec barre finale pour les URL du sitemap (canonicals sans barre finale).
+- Ajout d'un vrai `404.html` pour les URL inconnues ; suppression du fallback implicite vers l'accueil pour les erreurs de navigation.
+- `robots.txt` de la prévisualisation n'annonce plus le sitemap de production ; l'en-tête `X-Robots-Tag: noindex, nofollow, noarchive` existant est conservé.
+- Ces règles ne modifient ni `main`, ni le domaine public, ni le DNS. Les neuf correspondances legacy sont des routes de compatibilité préparées pour la prévisualisation et doivent être contrôlées par requête HTTP avant validation de production.

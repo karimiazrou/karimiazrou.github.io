@@ -1,5 +1,4 @@
+# DR MULTISERVICES — Cloudflare Pages preview only
+# Keep crawlable so search engines can read the X-Robots-Tag noindex header.
 User-agent: *
 Allow: /
-
-Sitemap: https://dr-multiservices.com/sitemap.xml
-Sitemap: https://dr-multiservices.com/sitemap-images.xml
