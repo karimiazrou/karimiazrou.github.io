@@ -1,0 +1,136 @@
+/* DR MULTISERVICES — Anti-Slop design layer v1.0
+   Scoped to the homepage preview. Original logo and core palette remain unchanged. */
+:root {
+  --dr-ink: #0f0f0f;
+  --dr-gold: #d4af37;
+  --dr-gold-bright: #ffd700;
+  --dr-paper: #f5f2e9;
+  --dr-muted: #b8b3a6;
+}
+body.dr-home-anti-slop {
+  background: var(--dr-ink);
+  color: var(--dr-paper);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body.dr-home-anti-slop section:first-of-type {
+  min-height: clamp(640px, 88svh, 920px);
+  isolation: isolate;
+}
+body.dr-home-anti-slop section:first-of-type > img:first-child {
+  filter: saturate(.82) contrast(1.06);
+}
+body.dr-home-anti-slop section:first-of-type::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(8,8,8,.90) 0%, rgba(8,8,8,.72) 42%, rgba(8,8,8,.18) 100%),
+    linear-gradient(0deg, rgba(8,8,8,.42), transparent 58%);
+}
+body.dr-home-anti-slop section:first-of-type > div.relative {
+  z-index: 2;
+}
+body.dr-home-anti-slop section:first-of-type h1 {
+  max-width: 13ch;
+  font-size: clamp(2.8rem, 6.2vw, 6rem);
+  line-height: .99;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+body.dr-home-anti-slop section:first-of-type h1 .text-gold-gradient {
+  color: var(--dr-gold-bright) !important;
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+}
+body.dr-home-anti-slop section:first-of-type .max-w-xl {
+  max-width: 42rem;
+  line-height: 1.72;
+}
+body.dr-home-anti-slop section:first-of-type .grid.max-w-2xl.grid-cols-3 {
+  display: none !important;
+}
+body.dr-home-anti-slop section#demande,
+body.dr-home-anti-slop section#savoir-faire,
+body.dr-home-anti-slop section#realisations,
+body.dr-home-anti-slop section#parcours {
+  padding-block: clamp(4rem, 7vw, 7rem);
+}
+body.dr-home-anti-slop section#demande h2,
+body.dr-home-anti-slop section#savoir-faire h2,
+body.dr-home-anti-slop section#realisations h2,
+body.dr-home-anti-slop section#parcours h2 {
+  max-width: 17ch;
+  font-size: clamp(2.25rem, 4.2vw, 3.8rem);
+  line-height: 1.04;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+body.dr-home-anti-slop section#savoir-faire a.gold-frame,
+body.dr-home-anti-slop section#realisations a.gold-frame {
+  border-color: rgba(212,175,55,.24);
+  border-radius: 14px;
+  box-shadow: 0 18px 46px rgba(0,0,0,.18);
+}
+body.dr-home-anti-slop section#savoir-faire a.gold-frame img,
+body.dr-home-anti-slop section#realisations a.gold-frame img {
+  filter: saturate(.88) contrast(1.03);
+}
+body.dr-home-anti-slop section#savoir-faire a.gold-frame:hover,
+body.dr-home-anti-slop section#realisations a.gold-frame:hover {
+  border-color: rgba(212,175,55,.58);
+}
+body.dr-home-anti-slop .gold-card {
+  border-color: rgba(212,175,55,.18);
+  box-shadow: 0 12px 32px rgba(0,0,0,.14);
+}
+body.dr-home-anti-slop .gold-ornament {
+  opacity: .7;
+}
+body.dr-home-anti-slop a.btn-gold,
+body.dr-home-anti-slop a[href^="tel:"],
+body.dr-home-anti-slop a[href*="wa.me"] {
+  min-height: 54px;
+}
+body.dr-home-anti-slop :where(a,button,input,textarea,select,[role="button"]):focus-visible {
+  outline: 3px solid var(--dr-gold-bright) !important;
+  outline-offset: 4px !important;
+}
+/* Unsupported commercial promises, unverified testimonials and indicative price tools
+   stay out of the preview until the owner validates their evidence and terms. */
+body.dr-home-anti-slop #why-us,
+body.dr-home-anti-slop #entretien,
+body.dr-home-anti-slop #testimonials,
+body.dr-home-anti-slop #calculateur,
+body.dr-home-anti-slop section:has([data-orientation="vertical"]) {
+  display: none !important;
+}
+@media (max-width: 700px) {
+  body.dr-home-anti-slop section:first-of-type {
+    min-height: min(820px, 92svh);
+  }
+  body.dr-home-anti-slop section:first-of-type::after {
+    background: linear-gradient(0deg, rgba(8,8,8,.96) 0%, rgba(8,8,8,.76) 48%, rgba(8,8,8,.28) 100%);
+  }
+  body.dr-home-anti-slop section:first-of-type h1 {
+    max-width: 11ch;
+    font-size: clamp(2.65rem, 11vw, 4.4rem);
+  }
+  body.dr-home-anti-slop section#demande,
+  body.dr-home-anti-slop section#savoir-faire,
+  body.dr-home-anti-slop section#realisations,
+  body.dr-home-anti-slop section#parcours {
+    padding-block: 3.5rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  body.dr-home-anti-slop *,
+  body.dr-home-anti-slop *::before,
+  body.dr-home-anti-slop *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+  }
+}
