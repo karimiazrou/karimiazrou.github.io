@@ -101,6 +101,8 @@ body.dr-home-anti-slop :where(a,button,input,textarea,select,[role="button"]):fo
 /* Unsupported commercial promises, unverified testimonials and indicative price tools
    stay out of the preview until the owner validates their evidence and terms. */
 body.dr-home-anti-slop #why-us,
+body.dr-home-anti-slop #realisations,
+body.dr-home-anti-slop section.relative.overflow-hidden.py-24,
 body.dr-home-anti-slop #entretien,
 body.dr-home-anti-slop #testimonials,
 body.dr-home-anti-slop #calculateur,
