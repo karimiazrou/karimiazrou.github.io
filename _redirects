@@ -1,50 +1,11 @@
 # DR MULTISERVICES — Cloudflare Pages preview redirects
-# Legacy .html URLs -> current canonical pages
-/contact.html /contact 301
-/faq.html /faq 301
-/climatisation.html /climatisation-marrakech 301
-/electricite.html /electricite-marrakech 301
-/chauffage.html /chauffage-marrakech 301
-/panneaux-solaires.html /panneaux-solaires-marrakech 301
-/videosurveillance.html /videosurveillance-marrakech 301
-/chambre-froide.html /chambre-froide-marrakech 301
-/domotique.html /domotique-marrakech 301
-
-# Normalize trailing slashes to canonical no-trailing-slash URLs
-/climatisation-marrakech/ /climatisation-marrakech 301
-/electricite-marrakech/ /electricite-marrakech 301
-/panneaux-solaires-marrakech/ /panneaux-solaires-marrakech 301
-/videosurveillance-marrakech/ /videosurveillance-marrakech 301
-/chambre-froide-marrakech/ /chambre-froide-marrakech 301
-/chauffage-marrakech/ /chauffage-marrakech 301
-/domotique-marrakech/ /domotique-marrakech 301
-/isolation-marrakech/ /isolation-marrakech 301
-/plomberie-marrakech/ /plomberie-marrakech 301
-/piscines-marrakech/ /piscines-marrakech 301
-/intervention-maroc/ /intervention-maroc 301
-/realisations/ /realisations 301
-/maintenance/ /maintenance 301
-/a-propos/ /a-propos 301
-/contact/ /contact 301
-/faq/ /faq 301
-/mentions-legales/ /mentions-legales 301
-/confidentialite/ /confidentialite 301
-/services/climatisation/ /services/climatisation 301
-/services/chauffage/ /services/chauffage 301
-/services/electricite/ /services/electricite 301
-/services/energies-renouvelables/ /services/energies-renouvelables 301
-/services/securite/ /services/securite 301
-/services/chambre-froide/ /services/chambre-froide 301
-/services/renovation/ /services/renovation 301
-/services/cvc-intelligent/ /services/cvc-intelligent 301
-/services/plomberie/ /services/plomberie 301
-/services/piscines/ /services/piscines 301
-/services/isolation/ /services/isolation 301
-/realisations/villa-palmeraie/ /realisations/villa-palmeraie 301
-/realisations/riad-medina/ /realisations/riad-medina 301
-/realisations/hotel-hivernage/ /realisations/hotel-hivernage 301
-/realisations/solaire-ourika/ /realisations/solaire-ourika 301
-/realisations/tableau-gueliz/ /realisations/tableau-gueliz 301
-/realisations/vrf-palace/ /realisations/vrf-palace 301
-/realisations/videosurveillance-targa/ /realisations/videosurveillance-targa 301
-/realisations/chambre-froide-gueliz/ /realisations/chambre-froide-gueliz 301
+# Legacy .html URLs -> current V4 pages (Cloudflare Pages directory routes use trailing slashes)
+/contact.html /contact/ 301
+/faq.html /faq/ 301
+/climatisation.html /climatisation-marrakech/ 301
+/electricite.html /electricite-marrakech/ 301
+/chauffage.html /chauffage-marrakech/ 301
+/panneaux-solaires.html /panneaux-solaires-marrakech/ 301
+/videosurveillance.html /videosurveillance-marrakech/ 301
+/chambre-froide.html /chambre-froide-marrakech/ 301
+/domotique.html /domotique-marrakech/ 301
