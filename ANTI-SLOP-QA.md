@@ -107,3 +107,18 @@ These sections are not deleted. They remain in the source for review and can be 
 - Corrected additional service claims on cold-room, heating and smart-building pages, including unsupported 24/7 emergency availability and fixed warranties.
 - Re-scanned the 11 service detail pages. No remaining visible 20-year tenure, free-audit/free-visit, fixed 24-hour response, 24/7 emergency or blanket 2-year/24-month warranty claims were found. The phrase “Énergie gratuite” remains only as a description of solar energy, not a free service.
 - Re-scanned the cold-room, pool, plumbing and video-surveillance location pages plus the national-intervention page; the checked unsupported claim patterns were absent.
+
+
+## Phase 3 — project-page authenticity and attribution cleanup (10 December 2026)
+
+- Reviewed all eight individual pages under `realisations/`.
+- The page copy did not provide verifiable project evidence: several pages used generic “Visuel de présentation” placeholders and generic process text while presenting named locations, properties or technical specifics as project references.
+- Reframed all eight pages as **illustrative technical sheets**. Updated page titles, descriptions, visible headings and introductory copy; removed the unverified property/location attributions and the specific “12 kWc” and “mis aux normes” wording.
+- Added a visible notice to every page explaining that the content is educational/illustrative and is not proof of a completed client project.
+- Static verification on all eight pages: notice present; former project names and named locations absent from the main content; old 12 kWc and “mis aux normes” claims absent.
+- This does not authenticate the underlying photographs. Images remain unverified and must be matched to actual DR MULTISERVICES jobs, with permission and accurate captions, before the pages can be represented as portfolio evidence.
+- The pages remain on the preview branch only; no production publication or Cloudflare deployment was performed.
+
+### Current blockers
+- HP Pavilion and Workstation remain offline in ReMCP; visual browser QA, responsive rendering and no-submit contact-form testing remain pending.
+- Photo provenance, client permissions and any project-specific measurements/dates still require owner validation.
