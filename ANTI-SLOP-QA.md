@@ -98,3 +98,12 @@ These sections are not deleted. They remain in the source for review and can be 
 - Final homepage static QA: **17/17 checks passed**. JSON-LD parses; no Review/AggregateRating, foundingDate or employee-count assertions remain in the homepage schema.
 - Confirmed the preview branch is `ai-anti-slop-preview-20261210`; `main` remains at its previously verified commit and is unchanged.
 - The preview remains noindex and has not been deployed.
+
+
+## Phase 2 — additional service-page cleanup
+
+- Corrected the remaining location landing pages for cold rooms, pools, plumbing and video surveillance: removed unverified 20-year, free-visit, free-quote, 24-hour response and blanket warranty claims.
+- Removed the free-travel / free-visit promises from the national intervention page.
+- Corrected additional service claims on cold-room, heating and smart-building pages, including unsupported 24/7 emergency availability and fixed warranties.
+- Re-scanned the 11 service detail pages. No remaining visible 20-year tenure, free-audit/free-visit, fixed 24-hour response, 24/7 emergency or blanket 2-year/24-month warranty claims were found. The phrase “Énergie gratuite” remains only as a description of solar energy, not a free service.
+- Re-scanned the cold-room, pool, plumbing and video-surveillance location pages plus the national-intervention page; the checked unsupported claim patterns were absent.
