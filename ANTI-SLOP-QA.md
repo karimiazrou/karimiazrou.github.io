@@ -88,3 +88,13 @@ These sections are not deleted. They remain in the source for review and can be 
 - Browser-based visual QA at desktop/tablet/mobile is pending: the paired HP Pavilion was listed but its remote computer session returned offline/unavailable during this phase.
 - Verify the authenticity and supporting evidence for each of the eight individual project case-study pages before restoring them to public navigation or search visibility.
 - Validate every remaining page's copy, image attribution, contact form behaviour, accessibility and SEO metadata before any production release.
+
+
+## Phase 2 final verification update
+
+- Removed the homepage maintenance-package section and testimonial section from the preview because the tier names, service levels and quoted customer statements were not verified.
+- Replaced the homepage's 20-year numeric claim with a location-based statement and removed the 24-hour quote statistic.
+- Updated homepage FAQ structured data to remove unsupported company-tenure, warranty, free-quote and emergency-response promises.
+- Final homepage static QA: **17/17 checks passed**. JSON-LD parses; no Review/AggregateRating, foundingDate or employee-count assertions remain in the homepage schema.
+- Confirmed the preview branch is `ai-anti-slop-preview-20261210`; `main` remains at its previously verified commit and is unchanged.
+- The preview remains noindex and has not been deployed.
