@@ -44,3 +44,10 @@ Le site actuel et la branche `main` restent inchangés. Supprimer le projet Clou
 - URL de test : `https://dr-multiservices-v4-preview.pages.dev/`.
 - Aucun domaine personnalisé n'est associé à ce projet ; le domaine `dr-multiservices.com`, la branche `main` et le DNS ne sont pas modifiés.
 - Contrôler les neuf redirections, les réponses 404 et les en-têtes HTTP avant toute décision de mise en production.
+
+
+## Synchronisation de la prévisualisation — 10 décembre 2026
+- La branche du projet Cloudflare Pages de TEST `cloudflare-premium-preview-2026-11-21` a été avancée vers le commit `84b0f0b682d1a4821b341171b27f450e8d0f71c1`.
+- Le projet reste isolé sur `*.pages.dev`, avec l'en-tête `X-Robots-Tag: noindex, nofollow, noarchive`.
+- Le commit GitHub est en attente de confirmation de statut Cloudflare ; la réponse HTTP et le rendu live ne sont pas encore vérifiés depuis cette session.
+- La branche `main`, le domaine `dr-multiservices.com` et le DNS restent inchangés.
