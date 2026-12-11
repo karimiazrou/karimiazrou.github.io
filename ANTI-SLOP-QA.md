@@ -179,3 +179,13 @@ These sections are not deleted. They remain in the source for review and can be 
 - Verified preview branch HEAD is `a3826ec54e00bdd84785d8557f325de28e39e729`; production `main` remains `112f77ee8c602787e3bf2105cc938ce38ba5bc71`.
 - No merge, deployment, DNS change, production write or publication was performed.
 - Remaining: audit noindex/canonical consistency on the other HTML pages, then perform live HTTP and browser QA when ReMCP computers are available.
+
+## Phase 7 — site-wide preview SEO isolation (11 December 2026)
+
+- Audited the 39 HTML content pages in the preview tree (excluding `404.html`).
+- Applied the preview-only robots directive `noindex, nofollow, noarchive` to all 39 pages, including the eight illustrative project sheets and the portfolio index.
+- Removed production-domain canonical tags from all 39 preview pages so preview documents do not declare production URLs as canonical.
+- Rechecked representative pages across homepage, contact, service detail, location/service landing and portfolio paths: robots directives are noindex, canonical tags are absent, and all sampled JSON-LD blocks parse successfully (0 invalid in the sample).
+- The preview-wide HTTP `X-Robots-Tag: noindex, nofollow, noarchive` remains in `_headers`.
+- This phase isolates the entire preview HTML set from search indexing; it does not alter production `main`, DNS or live deployment.
+- Remaining: complete exhaustive JSON-LD validation over every page and inspect rendered output, links, assets, image provenance, accessibility and form behaviour in a real browser. These browser checks remain blocked while the paired computers are offline in ReMCP.
