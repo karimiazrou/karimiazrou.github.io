@@ -168,3 +168,14 @@ These sections are not deleted. They remain in the source for review and can be 
 - Perform visual QA at desktop, tablet and mobile widths, test internal navigation and assets, and exercise the contact form without submitting it.
 - Authenticate portfolio imagery and obtain client permissions before representing any image as a completed project.
 - Do not merge to `main`, attach a custom domain or change DNS without explicit authorization.
+
+## Phase 6 — preview SEO isolation for illustrative project pages (11 December 2026)
+
+- Updated all eight individual illustrative project pages and the `/realisations` index.
+- Replaced page-level `robots=index,follow` directives with `noindex, nofollow, noarchive`.
+- Removed production-domain canonical tags from these nine preview pages to avoid sending preview canonical signals to the production domain.
+- Re-read all nine updated files from the preview branch: the noindex meta directive is present and no canonical tag remains.
+- The preview-wide `_headers` rule remains `X-Robots-Tag: noindex, nofollow, noarchive`.
+- Verified preview branch HEAD is `a3826ec54e00bdd84785d8557f325de28e39e729`; production `main` remains `112f77ee8c602787e3bf2105cc938ce38ba5bc71`.
+- No merge, deployment, DNS change, production write or publication was performed.
+- Remaining: audit noindex/canonical consistency on the other HTML pages, then perform live HTTP and browser QA when ReMCP computers are available.
