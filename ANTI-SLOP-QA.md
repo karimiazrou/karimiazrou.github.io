@@ -208,3 +208,17 @@ These sections are not deleted. They remain in the source for review and can be 
 - External Google Fonts, Google Maps, social destinations, telephone, email and WhatsApp links were not live-requested; their availability and destination correctness remain unverified. The repository audit does not replace a real browser/HTTP test.
 - No application page or asset was changed in this phase. No merge, production write, deployment, publication or DNS change.
 - Remaining: determine the intended owner of the two `/__grok/*` paths, verify external destinations and actual HTTP responses, then inspect rendered layout/accessibility and test the contact form without submitting when ReMCP/browser access is available.
+
+## Phase 9 correction — Grok web-app assets (12 December 2026)
+
+- Correction to the Phase 9 note: `/__grok/manifest.webmanifest` and `/__grok/icon-180.png` are both present in the tracked preview tree. The earlier missing-file finding was a false positive caused by excluding the `__grok/` directory in the local-reference checker. Both references resolve to tracked files; no page change was needed.
+- The manifest file was re-read and its JSON content is syntactically valid. Its referenced icon files are tracked in the repository tree.
+
+## Phase 10 — static accessibility, image and contact-form review (12 December 2026)
+
+- Re-read all 39 HTML content pages and inspected every `img` element: no image element is missing an `alt` attribute. Repeated empty-alt thumbnails in the service picker are small decorative previews adjacent to text labels, so their empty alternative text is appropriate. Portfolio technical-sheet images carry descriptive illustrative alt text.
+- Confirmed that all local image files referenced by the pages exist in the tracked tree. This does not verify image rights, authenticity, visual quality, loading or responsive crop; portfolio imagery provenance still requires validation.
+- Inspected the contact page and its form scripts without submitting any data. Form fields in the quote-form component have associated labels and required-field checks. However, `github-pages-contact.js` intercepts submit events in the capture phase, prevents the component's `POST /contact.php` path and prepares a WhatsApp message instead. This is a consequential routing choice that must be tested in a real browser and confirmed as the intended preview behaviour before any deployment; no submission was made and no code was changed.
+- Static source review cannot establish keyboard focus order, contrast, screen-reader output, mobile layout, actual image rendering or form success. These checks remain pending a live browser session; the paired ReMCP computers remain unavailable.
+- No page, image, form or asset was modified in this phase. No production write, merge, deployment, publication or DNS change.
+- Next: validate the WhatsApp-versus-HTTP form behaviour in browser preview, inspect mobile and keyboard accessibility, and verify image rights/provenance before release consideration.
