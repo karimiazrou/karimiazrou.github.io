@@ -198,3 +198,13 @@ These sections are not deleted. They remain in the source for review and can be 
 - This validates JSON syntax only; it does not certify Schema.org vocabulary semantics, Google rich-result eligibility, external URLs, or the rendered page behaviour.
 - No content files required correction in this phase. No changes to production `main`, no merge, deployment, DNS change or publication.
 - Remaining: audit internal links and local asset references against the repository tree; inspect image provenance and accessibility; test the contact form without submitting; run live HTTP and browser checks when the paired ReMCP computers are available.
+
+## Phase 9 — internal navigation and local asset reference audit (12 December 2026)
+
+- Compared local `href`, `src` and `poster` references in all 39 HTML content pages against the complete, non-truncated preview Git tree (464 tracked files).
+- All first-party local page routes and repository-backed asset references resolved to a tracked file or an `index.html` route target; no missing local route, image, CSS or JavaScript target was found in this pass.
+- Inspected all 10 tracked CSS files for local `url(...)` and `@import` dependencies; no local CSS dependency references were found.
+- Exception requiring follow-up: 30 of the 39 HTML pages reference `/__grok/manifest.webmanifest` and `/__grok/icon-180.png`, but neither path exists in the tracked preview tree. They may be supplied by deployment/runtime infrastructure, but this cannot be confirmed from repository contents alone. The other nine pages do not contain these references. No removal or replacement was made because the intended runtime owner is not established.
+- External Google Fonts, Google Maps, social destinations, telephone, email and WhatsApp links were not live-requested; their availability and destination correctness remain unverified. The repository audit does not replace a real browser/HTTP test.
+- No application page or asset was changed in this phase. No merge, production write, deployment, publication or DNS change.
+- Remaining: determine the intended owner of the two `/__grok/*` paths, verify external destinations and actual HTTP responses, then inspect rendered layout/accessibility and test the contact form without submitting when ReMCP/browser access is available.
