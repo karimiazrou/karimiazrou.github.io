@@ -189,3 +189,12 @@ These sections are not deleted. They remain in the source for review and can be 
 - The preview-wide HTTP `X-Robots-Tag: noindex, nofollow, noarchive` remains in `_headers`.
 - This phase isolates the entire preview HTML set from search indexing; it does not alter production `main`, DNS or live deployment.
 - Remaining: complete exhaustive JSON-LD validation over every page and inspect rendered output, links, assets, image provenance, accessibility and form behaviour in a real browser. These browser checks remain blocked while the paired computers are offline in ReMCP.
+
+## Phase 8 — exhaustive structured-data syntax check (12 December 2026)
+
+- Re-read all 39 HTML content pages on the preview branch (excluding `404.html`), in batches, and parsed every `application/ld+json` script block as JSON.
+- Result: 113 JSON-LD blocks found; 113 parsed successfully; 0 JSON syntax errors.
+- Confirmed on all 39 pages during the same pass that the page-level robots directive is `noindex, nofollow, noarchive` and that no HTML canonical link remains.
+- This validates JSON syntax only; it does not certify Schema.org vocabulary semantics, Google rich-result eligibility, external URLs, or the rendered page behaviour.
+- No content files required correction in this phase. No changes to production `main`, no merge, deployment, DNS change or publication.
+- Remaining: audit internal links and local asset references against the repository tree; inspect image provenance and accessibility; test the contact form without submitting; run live HTTP and browser checks when the paired ReMCP computers are available.
