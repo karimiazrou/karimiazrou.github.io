@@ -307,3 +307,19 @@ These sections are not deleted. They remain in the source for review and can be 
 - Aucun changement de `main`, aucun merge, déploiement, publication, DNS, achat ou envoi externe.
 - Aucun formulaire soumis et aucun message WhatsApp envoyé.
 - La QA navigateur réelle (DOM/CDP, rendu responsive, clavier, formulaires sans soumission) et les tests HTTP des redirections restent en attente d’un moyen d’inspection exploitable. Le site n’est donc pas déclaré prêt à publier.
+
+
+## Phase 14 — audit complémentaire des pages locales et métadonnées (13 décembre 2026)
+
+- GTB / CVC intelligent : suppression des réductions chiffrées non démontrées (« jusqu’à 40 % » et « −20 à −40 % ») dans les cartes, paragraphes et données SSR. Remplacement par une explication indiquant que les économies éventuelles dépendent de l’état initial, des équipements, des réglages et des usages.
+- Landing solaire Marrakech : suppression du délai de retour sur investissement « 4 à 7 ans » et réécriture de la description SEO/Schema pour annoncer une estimation économique après étude, sans promesse de ROI.
+- Chambre froide : retrait des mentions d’intervention « urgence 24/7 » et de « 20 ans de froid commercial » dans les métadonnées de service. Les modalités d’intervention sont renvoyées aux équipements et au contrat.
+- Électricité : suppression des affirmations de disponibilité 24/7, de « 20 ans d’ouvrage » et de certificat de conformité systématique dans les métadonnées. La description distingue maintenant les vérifications finales et les documents applicables selon le périmètre du projet et la réglementation.
+- Les textes visibles et les données SEO/Schema correspondantes ont été alignés dans les fichiers HTML SSR. Aucun contenu commercial nouveau ni tarif fixe n’a été ajouté.
+- Limite : l’audit de cette phase a porté sur les chaînes commerciales détectées par motifs ciblés ; il ne constitue pas une validation technique des installations, une vérification juridique complète ni une revue exhaustive de toutes les FAQ et images des pages locales.
+
+### Gouvernance et statut
+- Écritures uniquement sur `ai-anti-slop-preview-20261210`.
+- Pas de déploiement, publication, merge, changement DNS, achat ou envoi externe.
+- `main` demeure inchangée.
+- Les vérifications réelles de rendu, responsive, navigation clavier, formulaires sans soumission, réponses HTTP et redirections restent bloquées par l’indisponibilité CDP et l’absence de capture exploitable. Le site demeure en préproduction et n’est pas déclaré prêt à publier.
