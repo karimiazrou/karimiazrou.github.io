@@ -5,7 +5,7 @@
       "identifier": "urn:air:dr-multiservices.com:site-knowledge:document",
       "displayName": "DR MULTISERVICES — Site knowledge and service directory",
       "type": "text/markdown",
-      "url": "https://dr-multiservices.com/llms.txt",
+      "url": "https://dr-multiservices-v4-preview.pages.dev/llms.txt",
       "description": "French-language directory of DR MULTISERVICES services, project guidance, service pages and contact routes.",
       "representativeQueries": [
         "Quels services techniques propose DR MULTISERVICES à Marrakech ?",
