@@ -245,3 +245,42 @@ These sections are not deleted. They remain in the source for review and can be 
 - Aucun fichier de page, CSS, JavaScript, image ou configuration n’a été modifié. Seul ce rapport QA est complété sur la branche preview. Aucune écriture sur `main`, aucun merge, déploiement, publication, changement DNS ou achat.
 - Correction de statut : la Workstation n’est plus « indisponible » ; elle est en ligne. La limitation actuelle porte sur l’inspection DOM/CDP, pas sur la connexion ReMCP à l’ordinateur.
 - Suite : poursuivre l’audit statique ciblé des titres/landmarks et des règles CSS des parcours prioritaires ; reprendre les tests DOM, clavier, responsive et rendu dès que CDP redevient disponible, sans modifier le site avant constat vérifié.
+
+
+## Phase 12 — reprise QA statique et métadonnées (13 décembre 2026)
+
+### Contrôles structurels HTML
+- Relecture des 40 fichiers HTML suivis, y compris `404.html`.
+- Chaque page contrôlée possède un seul `h1`, une balise viewport et aucun identifiant HTML dupliqué détecté par le contrôle statique.
+- Aucun élément `img` sans attribut `alt` détecté.
+- Aucun bouton sans nom accessible détecté par présence de texte, `aria-label` ou `title`.
+- Ces contrôles statiques ne remplacent pas un audit WCAG complet du rendu, des contrastes calculés, du focus clavier ou des annonces par lecteur d’écran.
+
+### Liens et métadonnées
+- Contrôle des références locales `href`, `src` et `action` sur les pages relues : aucune cible locale manquante détectée dans les lots vérifiés.
+- Ajout des URL canoniques manquantes sur 19 pages de contenu et harmonisation de `og:url` sur les huit fiches techniques illustratives et l’index des réalisations.
+- La directive preview `noindex` et l’en-tête `X-Robots-Tag` restent actifs. Aucune activation de l’indexation n’a été effectuée.
+- Les redirections legacy et les réponses HTTP n’ont pas été testées en direct dans cette phase.
+
+### Formulaire et navigation
+- Le script `github-pages-contact.js` intercepte la soumission du formulaire et prépare un message WhatsApp ; il ne transmet pas les données à un serveur de réception. Le code a été inspecté sans remplir ni soumettre le formulaire.
+- Aucun message WhatsApp n’a été préparé ou envoyé.
+- Les liens internes locaux ont été comparés à l’arborescence Git ; aucun lien local cassé n’a été détecté dans les pages vérifiées.
+
+### Limites navigateur
+- La Workstation Windows x64 est en ligne et la session de bureau est disponible.
+- Le contrôle CDP reste indisponible ; le navigateur présente des onglets ouverts mais l’inspection DOM et l’émulation responsive automatisée ne sont pas accessibles.
+- Une capture d’écran de bureau a été demandée, mais aucun rendu exploitable de la page web n’a pu être analysé. Aucun test visuel mobile/tablette/desktop n’est revendiqué.
+- Le formulaire n’a pas été soumis ; aucun clic de CTA externe n’a été effectué.
+
+### Gouvernance
+- Toutes les écritures de cette phase restent sur `ai-anti-slop-preview-20261210`.
+- `main`, le domaine public, le DNS et les paramètres de production n’ont pas été modifiés.
+- Aucun déploiement, publication, fusion, achat ou envoi externe n’a été effectué.
+
+### Restant avant toute décision de publication
+- Rétablir une inspection DOM/CDP exploitable ou utiliser un navigateur de test isolé avec capture vérifiable.
+- Tester les parcours desktop/tablette/mobile, navigation clavier, menus et validation du formulaire sans soumission.
+- Vérifier les réponses HTTP, les neuf redirections, le 404 et les en-têtes réels sur le projet Pages isolé.
+- Valider la provenance et les autorisations d’utilisation des photos illustratives.
+- Confirmer explicitement le comportement WhatsApp du formulaire et les métadonnées canoniques retenues pour la prévisualisation.
