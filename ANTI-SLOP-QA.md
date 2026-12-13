@@ -284,3 +284,26 @@ These sections are not deleted. They remain in the source for review and can be 
 - Vérifier les réponses HTTP, les neuf redirections, le 404 et les en-têtes réels sur le projet Pages isolé.
 - Valider la provenance et les autorisations d’utilisation des photos illustratives.
 - Confirmer explicitement le comportement WhatsApp du formulaire et les métadonnées canoniques retenues pour la prévisualisation.
+
+
+## Phase 13 — fiabilisation des promesses commerciales des pages services (13 décembre 2026)
+
+### Corrections réalisées sur la branche preview
+- Énergies renouvelables : retrait de la promesse « Jusqu’à −90 % » et de l’affirmation selon laquelle le réseau ne serait plus qu’un appoint. La page précise désormais que le niveau d’autoconsommation dépend du profil de consommation, de la puissance installée et des conditions d’exploitation.
+- Énergies renouvelables : retrait des exemples chiffrés d’économies annuelles et de temps d’amortissement (5 500 DH, 9 500 DH, 19 000 DH, 38 000 DH+ et 3–6 ans). Le tableau indique maintenant que production, économies et retour éventuel doivent être calculés après étude. Les valeurs ont été corrigées dans le rendu HTML et dans les données SSR sérialisées.
+- Chauffage : suppression des promesses « Jusqu’à −60 % », « Jusqu’à 30 % », des rendements chiffrés non contextualisés (109 %, >80 %) et de la formulation « 20 ans d’ouvrage, garantie 24 mois, entretien inclus ». Les performances et garanties sont désormais renvoyées aux fiches fabricant, à la configuration et au devis.
+- Plomberie : suppression de « 20 ans d’ouvrage, garantie 24 mois » et du délai générique « tests d’étanchéité 24 h » ; les garanties et vérifications sont renvoyées aux conditions du projet et du devis.
+- Rénovation : retrait de la garantie générique « 24 mois » au profit des garanties applicables précisées au devis et au contrat.
+- Piscines : retrait de l’affirmation chiffrée « −40 % pertes » au profit d’une description non chiffrée de l’isolation adaptée au bassin.
+
+### Vérifications après modification
+- Les chaînes commerciales signalées ont été recherchées à nouveau dans les fichiers HTML concernés ; aucune des formulations ciblées n’est restée dans les contrôles finaux.
+- Les corrections ont été faites dans les pages HTML de preview, y compris les données de rendu côté serveur présentes dans ces fichiers.
+- Les composants JavaScript de route inspectés ne contenaient pas ces valeurs ciblées ; les données concernées provenaient du contenu HTML/SSR de chaque route.
+- Cette opération est un contrôle de cohérence éditoriale statique, pas une validation technique des rendements, des garanties fabricant ni une certification juridique.
+
+### Gouvernance
+- Modifications exclusivement sur `ai-anti-slop-preview-20261210`.
+- Aucun changement de `main`, aucun merge, déploiement, publication, DNS, achat ou envoi externe.
+- Aucun formulaire soumis et aucun message WhatsApp envoyé.
+- La QA navigateur réelle (DOM/CDP, rendu responsive, clavier, formulaires sans soumission) et les tests HTTP des redirections restent en attente d’un moyen d’inspection exploitable. Le site n’est donc pas déclaré prêt à publier.
