@@ -222,3 +222,13 @@ These sections are not deleted. They remain in the source for review and can be 
 - Static source review cannot establish keyboard focus order, contrast, screen-reader output, mobile layout, actual image rendering or form success. These checks remain pending a live browser session; the paired ReMCP computers remain unavailable.
 - No page, image, form or asset was modified in this phase. No production write, merge, deployment, publication or DNS change.
 - Next: validate the WhatsApp-versus-HTTP form behaviour in browser preview, inspect mobile and keyboard accessibility, and verify image rights/provenance before release consideration.
+
+
+## Phase 11 — reprise partielle du contrôle navigateur (13 décembre 2026)
+
+- La Workstation Windows x64 est de nouveau joignable via ReMCP ; Microsoft Edge est accessible dans la session de bureau.
+- Navigation manuelle dans Edge vers `https://dr-multiservices-v4-preview.pages.dev/`, puis vers `https://dr-multiservices-v4-preview.pages.dev/contact/`. La barre d’adresse confirme l’URL de prévisualisation et le titre de l’onglet est devenu « Devis climatisation & solaire Marrakech | DR MULTISERVICES » après ouverture de la route contact. Cela confirme que la navigation du navigateur atteint une page portant le titre attendu, mais ne constitue pas une validation HTTP indépendante ni une inspection du contenu DOM.
+- L’interface de débogage CDP reste indisponible (`browser_readiness: unavailable`) et l’arbre d’accessibilité natif d’Edge n’expose pas le DOM de la page. L’OCR local n’est pas disponible sur cette machine. En conséquence, l’affichage réel, les images, les contrôles du formulaire, le responsive, l’ordre clavier et les messages de validation ne sont pas encore vérifiés.
+- Le formulaire n’a pas été soumis, aucun message WhatsApp n’a été envoyé et aucune donnée n’a été saisie.
+- Aucun fichier du site ni configuration n’a été modifié dans cette opération. Aucune publication, aucun déploiement, aucune modification DNS, aucun merge et aucune écriture sur `main`.
+- Suite : rétablir une méthode d’inspection DOM/visuelle fiable (CDP ou capture exploitable), puis vérifier la page contact et les principaux parcours sans soumettre le formulaire.
