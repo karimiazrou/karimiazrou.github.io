@@ -258,7 +258,7 @@ These sections are not deleted. They remain in the source for review and can be 
 
 ### Liens et métadonnées
 - Contrôle des références locales `href`, `src` et `action` sur les pages relues : aucune cible locale manquante détectée dans les lots vérifiés.
-- Ajout des URL canoniques manquantes sur 19 pages de contenu et harmonisation de `og:url` sur les huit fiches techniques illustratives et l’index des réalisations.
+- Ajout des URL canoniques manquantes sur 20 pages de contenu et harmonisation de `og:url` sur les huit fiches techniques illustratives et l’index des réalisations.
 - La directive preview `noindex` et l’en-tête `X-Robots-Tag` restent actifs. Aucune activation de l’indexation n’a été effectuée.
 - Les redirections legacy et les réponses HTTP n’ont pas été testées en direct dans cette phase.
 
