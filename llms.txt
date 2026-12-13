@@ -27,7 +27,6 @@ Les prestations sont étudiées selon le site, les équipements et les besoins d
 
 - [Accueil](https://dr-multiservices.com/)
 - [À propos de DR MULTISERVICES](https://dr-multiservices.com/a-propos/)
-- [Tous les services](https://dr-multiservices.com/services/)
 - [Climatisation à Marrakech](https://dr-multiservices.com/climatisation-marrakech/)
 - [Chauffage](https://dr-multiservices.com/chauffage-marrakech/)
 - [Électricité](https://dr-multiservices.com/electricite-marrakech/)
