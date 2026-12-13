@@ -48,3 +48,22 @@ After a no-index preview is made available, run browser checks and Lighthouse on
 ## Action requise pour le prochain jalon
 
 Créer/activer une prévisualisation Cloudflare Pages de la branche `agentic-browsing-preview-20261213` dans le projet isolé, en conservant le domaine `pages.dev`, sans domaine personnalisé et sans toucher au domaine public, au DNS ou à `main`. Après obtention de son URL effective, refaire les vérifications HTTP (HTML, `X-Robots-Tag`, `llms.txt`, ARD), puis Lighthouse.
+
+
+## En-tête HTTP de la prévisualisation existante — vérification navigateur
+
+Une requête navigateur en lecture seule sur `https://dr-multiservices-v4-preview.pages.dev/` a confirmé :
+- HTTP `200`
+- `Content-Type: text/html; charset=utf-8`
+- `X-Robots-Tag: noindex, nofollow, noarchive`
+- `Cache-Control: public, max-age=0, must-revalidate`
+
+La protection anti-indexation HTTP de cette prévisualisation existante est donc confirmée. Cela ne change pas le constat : son `/.well-known/ard.json` répond `404`, et elle ne sert pas les changements de la branche Agentic Browsing.
+
+## État des branches
+
+Au contrôle du 13 décembre 2026 :
+- `cloudflare-premium-preview-2026-11-21` : `719500dd998014d23784705248d353b8545b9a08`
+- `agentic-browsing-preview-20261213` : `0b7b77dd585a08d06ca09ba85fe34edb9726a522`
+
+Les branches sont distinctes. Aucun transfert ou fusion vers la branche Cloudflare n'a été effectué.
