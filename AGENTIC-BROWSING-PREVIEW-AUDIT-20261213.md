@@ -59,3 +59,33 @@ Limites :
 - Aucun test Lighthouse/PageSpeed, Core Web Vitals, clavier/focus complet, ou interaction réelle du navigateur n'a été effectué.
 - Le sitemap de prévisualisation répond HTTP 200 et conserve les URL du domaine officiel ; il n'est pas annoncé dans le robots.txt de test. Ne pas interpréter cette prévisualisation comme une validation de mise en production.
 - Le déploiement est uniquement celui du projet de test Cloudflare Pages ; aucune publication sur le site officiel n'a été faite.
+
+
+## Audit SEO technique et Lighthouse — 13 décembre 2026
+
+Projet d'audit distinct : `DR MULTISERVICES — Preview QA 2026-12-13`.
+Audit : `afd6dcdc-2792-4483-ba92-d7fc6860b588`.
+URL auditée : `https://dr-multiservices-v4-preview.pages.dev/`.
+
+Résultats de crawl :
+- 50 URL examinées ; le budget maximal de 50 pages a été atteint (`crawl-page-limit`). Le crawl n'est donc pas une couverture exhaustive du domaine.
+- 0 page en erreur de récupération.
+- 0 image identifiée sans texte alternatif parmi les pages inspectées.
+- 46 constats, tous de sévérité informative :
+  - 15 pages marquées noindex (attendu pour la prévisualisation).
+  - 15 pages canonicalisées vers le domaine de production (attendu pour cette prévisualisation, à revoir avant toute migration).
+  - 15 titres dépassant la longueur indicative de 60 caractères.
+  - 1 meta description trop longue (page `/organisation/`, 213 caractères ; cible indicative 70–160).
+- Le crawl a trouvé des variantes d'URL sans slash final renvoyant une redirection Cloudflare 308 vers les routes avec slash. Pas d'erreur de page observée ; harmoniser les liens internes avec les routes finales pourrait éviter ces redirections.
+
+Lighthouse :
+- 20 exécutions prévues, mais 19 n'ont pas pu être exécutées car le solde du service d'audit ne permettait pas le coût estimé (environ 7 crédits par exécution ; 3 crédits restants). Aucun achat ni rechargement n'a été effectué.
+- Une seule mesure exploitable : page `/organisation/`, mobile — Performance 92, Accessibilité 100, Bonnes pratiques 96, SEO 69 ; LCP 2 670 ms ; CLS 0,023 ; TTFB 158 ms ; INP non disponible.
+- Cette mesure isolée ne représente pas la page d'accueil ni l'ensemble du site ; ne pas la présenter comme un score global.
+- Aucun score Lighthouse desktop fiable ni série de Core Web Vitals de terrain n'a été obtenu.
+
+Décision QA :
+- Aucun blocage critique ou avertissement technique n'a été signalé dans le rapport d'issues ; les constats disponibles sont informatifs et cohérents avec le statut de prévisualisation.
+- Ne pas modifier automatiquement les titres/meta descriptions sur la base de seuils génériques : valider d'abord les formulations SEO et la marque.
+- Avant mise en production, faire un crawl exhaustif et refaire les mesures Lighthouse avec une méthode gratuite/solde disponible, sans autoriser de dépense automatique.
+- La prévisualisation reste séparée de `main`, du domaine officiel et du DNS.
