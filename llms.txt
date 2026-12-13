@@ -2,34 +2,60 @@
 
 > Entreprise de services techniques basée à Marrakech, au Maroc. Basés à Marrakech • Interventions partout au Maroc.
 
+DR MULTISERVICES accompagne les particuliers et les professionnels dans l’étude, l’installation, la maintenance et le dépannage des équipements techniques et énergétiques des bâtiments. Les prestations concernent notamment les villas, riads, hôtels, commerces, bâtiments tertiaires et sites industriels.
+
 Site officiel : https://dr-multiservices.com/
-Langue du site : français.
+Langue principale : français.
+Zone d’intervention : Marrakech et l’ensemble du Maroc.
 
-## Activités
+## Services
 
-Installation, entretien et dépannage : climatisation et ventilation, chauffage, chambres froides, électricité, interphonie, alarmes, vidéosurveillance et contrôle d’accès. Prestations pour particuliers et professionnels, villas, riads et bâtiments professionnels.
+- **Climatisation, chauffage et ventilation (CVC/HVAC)** : systèmes split, multi-split, gainables, VRV/VRF, climatisation centralisée, pompes à chaleur, installation, mise en service, entretien et dépannage.
+- **Froid industriel et commercial** : chambres froides positives et négatives, équipements frigorifiques, installation, diagnostic et maintenance.
+- **Électricité et automatismes** : installations électriques, tableaux, mise en conformité, diagnostic, automatisation et domotique.
+- **Énergie solaire** : installations photovoltaïques, autoconsommation et pompage solaire.
+- **GTB / CVC intelligent** : supervision technique des bâtiments, régulation, gestion énergétique et intégration de systèmes.
+- **Sécurité** : vidéosurveillance, alarmes, contrôle d’accès et interphonie.
+- **Plomberie** : réseaux, sanitaires, recherche de fuites et équipements hydrauliques.
+- **Rénovation et peinture** : rénovation intérieure, revêtements, plâtrerie et finitions.
+- **Piscines et spas** : équipements et interventions techniques.
+- **Isolation thermique** : solutions d’isolation pour bâtiments.
 
-## Contact
+Les prestations sont étudiées selon le site, les équipements et les besoins du client. **Tarifs : sur devis.**
 
-- Téléphone : +212661844673
-- WhatsApp : https://wa.me/212661844673
-- Contact et demande de devis : https://dr-multiservices.com/contact/
-- Les besoins et contraintes du chantier sont à préciser pour établir un devis adapté.
+## Pages principales
 
-## Pages de référence
-
+- [Accueil](https://dr-multiservices.com/)
+- [À propos de DR MULTISERVICES](https://dr-multiservices.com/a-propos/)
 - [Climatisation à Marrakech](https://dr-multiservices.com/climatisation-marrakech/)
-- [Chambres froides](https://dr-multiservices.com/chambre-froide-marrakech/)
+- [Chauffage](https://dr-multiservices.com/chauffage-marrakech/)
 - [Électricité](https://dr-multiservices.com/electricite-marrakech/)
-- [Sécurité, alarmes et contrôle d’accès](https://dr-multiservices.com/services/securite/)
+- [Énergies renouvelables et solaire](https://dr-multiservices.com/panneaux-solaires-marrakech/)
+- [Chambres froides](https://dr-multiservices.com/chambre-froide-marrakech/)
+- [GTB et CVC intelligent](https://dr-multiservices.com/services/cvc-intelligent/)
+- [Sécurité et vidéosurveillance](https://dr-multiservices.com/videosurveillance-marrakech/)
+- [Plomberie](https://dr-multiservices.com/plomberie-marrakech/)
+- [Rénovation et peinture](https://dr-multiservices.com/services/renovation/)
+- [Piscines](https://dr-multiservices.com/piscines-marrakech/)
+- [Isolation](https://dr-multiservices.com/isolation-marrakech/)
 - [Maintenance](https://dr-multiservices.com/maintenance/)
-- [Interventions au Maroc](https://dr-multiservices.com/intervention-maroc/)
+- [Réalisations](https://dr-multiservices.com/realisations/)
+- [Interventions partout au Maroc](https://dr-multiservices.com/intervention-maroc/)
 - [Questions fréquentes](https://dr-multiservices.com/faq/)
-- [Présentation de l’entreprise](https://dr-multiservices.com/a-propos/)
+
+## Contact et demande de devis
+
+- Téléphone : +212 6 61 84 46 73
+- WhatsApp : https://wa.me/212661844673
+- Email : karimi@dr-multiservices.com
+- Formulaire de contact : https://dr-multiservices.com/contact/
+- Localisation : Mhamid, Marrakech, Maroc.
+
+Pour une demande, préciser le type de bâtiment, la ville, le service souhaité, les équipements concernés et le besoin (installation, maintenance ou dépannage).
 
 ## Ressources
 
-- Sitemap : https://dr-multiservices.com/sitemap.xml
+- Sitemap XML : https://dr-multiservices.com/sitemap.xml
 - Logo : https://dr-multiservices.com/logo.png
 
-Ce fichier résume les informations de contact et les pages du site ; les conditions d’intervention et garanties doivent être confirmées avec l’entreprise pour chaque projet.
+Ce fichier est un index informatif destiné à faciliter la découverte du contenu du site par les systèmes automatisés. Il ne remplace pas les pages officielles, un diagnostic technique, ni un devis confirmé par DR MULTISERVICES.
