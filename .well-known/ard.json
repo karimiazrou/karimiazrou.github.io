@@ -1,7 +1,7 @@
 {
-  "@context": "https://agenticresourcediscovery.org/context/v1",
   "entries": [
     {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
       "identifier": "urn:air:dr-multiservices.com:site-knowledge:document",
       "displayName": "DR MULTISERVICES — Site knowledge and service directory",
       "type": "text/markdown",
