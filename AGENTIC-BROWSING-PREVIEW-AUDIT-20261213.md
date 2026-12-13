@@ -35,3 +35,27 @@ Périmètre : branche de préparation uniquement. Aucun déploiement n'a été d
 ## Suite recommandée
 
 Après autorisation explicite, déployer uniquement cette branche sur une prévisualisation isolée `pages.dev`, puis exécuter les tests HTTP et navigateur réels avant toute décision ultérieure.
+
+
+## Vérification HTTP après déploiement — 13 décembre 2026
+
+Déploiement effectué sur la branche dédiée au projet Cloudflare Pages de test `dr-multiservices-v4-preview`, sans toucher à `main`, au domaine public ni au DNS.
+
+Contrôles effectués sur l'URL `pages.dev` avec récupération live :
+- Accueil : HTTP 200.
+- `/llms.txt` : HTTP 200, `text/plain; charset=utf-8`, contenu de présentation et répertoire des services.
+- `/.well-known/ard.json` : HTTP 200, `application/ard+json`; l'URL déclarée pointe vers le `llms.txt` de la prévisualisation.
+- `/organisation/`, `/climatisation-marrakech/` et `/contact/` : HTTP 200.
+- Anciennes routes `/climatisation.html` et `/contact.html` : redirection suivie vers les routes canoniques de prévisualisation, résultat final HTTP 200.
+- URL aléatoire de test : HTTP 404 avec la page d'erreur dédiée.
+- `/robots.txt` : HTTP 200 ; accès autorisé afin que les robots puissent lire les directives noindex.
+- Les pages testées exposent la meta robots `noindex, nofollow, noarchive`.
+- Vérification du DOM en mode mobile : navigation basse avec actions Appeler, WhatsApp et Devis ; présence du lien d'accès au contenu.
+- Formulaire : champs étiquetés, champs obligatoires présents ; le bouton annonce clairement « Préparer ma demande sur WhatsApp » et la notice précise que le message doit être vérifié puis envoyé par l'utilisateur. Aucun formulaire réel n'a été soumis.
+
+Limites :
+- Le test a confirmé la réponse HTTP et les balises meta ; l'en-tête de réponse `X-Robots-Tag` n'a pas pu être lu indépendamment avec l'outil de récupération utilisé.
+- Aucun test de soumission WhatsApp n'a été effectué ; aucun message client n'a été envoyé.
+- Aucun test Lighthouse/PageSpeed, Core Web Vitals, clavier/focus complet, ou interaction réelle du navigateur n'a été effectué.
+- Le sitemap de prévisualisation répond HTTP 200 et conserve les URL du domaine officiel ; il n'est pas annoncé dans le robots.txt de test. Ne pas interpréter cette prévisualisation comme une validation de mise en production.
+- Le déploiement est uniquement celui du projet de test Cloudflare Pages ; aucune publication sur le site officiel n'a été faite.
