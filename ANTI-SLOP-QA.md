@@ -232,3 +232,16 @@ These sections are not deleted. They remain in the source for review and can be 
 - Le formulaire n’a pas été soumis, aucun message WhatsApp n’a été envoyé et aucune donnée n’a été saisie.
 - Aucun fichier du site ni configuration n’a été modifié dans cette opération. Aucune publication, aucun déploiement, aucune modification DNS, aucun merge et aucune écriture sur `main`.
 - Suite : rétablir une méthode d’inspection DOM/visuelle fiable (CDP ou capture exploitable), puis vérifier la page contact et les principaux parcours sans soumettre le formulaire.
+
+## Phase 11.3 — reprise de l’inspection Edge et audit CSS statique (13 décembre 2026)
+
+- État ReMCP revérifié : la Workstation Windows x64 est en ligne (agent 0.2.278) ; HP-Pavilion est hors ligne. Edge est actif sur la Workstation.
+- L’arbre UI Automation natif d’Edge expose le document de la page contact et sa valeur URL `https://dr-multiservices-v4-preview.pages.dev/contact/`, ainsi que les onglets Edge ouverts. Il n’expose pas l’arbre DOM du contenu de la page.
+- Le contrôle CDP reste `unavailable` (aucune cible CDP détectée). Aucun navigateur n’a été lancé, aucun paramètre système ou profil Edge n’a été changé, aucune extension installée. La capture exploitable du rendu et l’inspection DOM restent donc bloquées.
+- Audit statique CSS des 10 feuilles suivies dans le dépôt : les feuilles de personnalisation incluent des breakpoints mobiles (notamment 700 px, 750 px, 640 px et 430 px selon la feuille), des règles `:focus-visible` sur plusieurs composants interactifs et des adaptations `prefers-reduced-motion: reduce`. Les bundles CSS générés contiennent également des breakpoints responsive Tailwind (40/48/64/80/96 rem) et des styles de focus.
+- Sur la page contact, le bandeau mobile supérieur utilise `overflow-x-auto` ; c’est un défilement horizontal explicitement défini pour ce bandeau, pas une preuve à lui seul d’un débordement horizontal global. Des règles `overflow:hidden/clip` existent dans certaines feuilles et doivent être vérifiées visuellement pour exclure toute coupe de contenu.
+- Les règles CSS seules ne permettent pas de certifier les contrastes calculés, le rendu réel, l’absence de débordement à chaque largeur, le chargement des images, l’ordre de tabulation ou l’annonce par lecteur d’écran. Aucun résultat de ces tests n’est revendiqué.
+- Le formulaire n’a pas été rempli ni soumis ; aucun message WhatsApp n’a été préparé ou envoyé pendant cette opération.
+- Aucun fichier de page, CSS, JavaScript, image ou configuration n’a été modifié. Seul ce rapport QA est complété sur la branche preview. Aucune écriture sur `main`, aucun merge, déploiement, publication, changement DNS ou achat.
+- Correction de statut : la Workstation n’est plus « indisponible » ; elle est en ligne. La limitation actuelle porte sur l’inspection DOM/CDP, pas sur la connexion ReMCP à l’ordinateur.
+- Suite : poursuivre l’audit statique ciblé des titres/landmarks et des règles CSS des parcours prioritaires ; reprendre les tests DOM, clavier, responsive et rendu dès que CDP redevient disponible, sans modifier le site avant constat vérifié.
