@@ -34,3 +34,17 @@ The branch's preview no-index directives are intentionally preserved. Do not rem
 ## Next validation gate
 
 After a no-index preview is made available, run browser checks and Lighthouse on the preview URL (mobile and desktop), inspect CLS/LCP/INP, verify ARD and `llms.txt` responses, and confirm the preview remains non-indexable. Production release remains a separate decision requiring explicit approval.
+
+
+## Prévisualisation Cloudflare — vérification du 13 décembre 2026
+
+- URL du projet de test déjà documentée : `https://dr-multiservices-v4-preview.pages.dev/` ; elle répond `200`.
+- Le fichier `/llms.txt` sur cette ancienne prévisualisation répond `200`.
+- Le manifeste `/.well-known/ard.json` sur cette prévisualisation répond `404` : le déploiement actuellement accessible ne contient donc pas encore le manifeste de la branche Agentic Browsing.
+- L'URL de déploiement de branche testée, `https://agentic-browsing-preview-20261213.dr-multiservices-v4-preview.pages.dev/`, répond `404 Deployment Not Found`. Aucune prévisualisation de cette branche n'est actuellement accessible à cette adresse.
+- Le titre/meta robots récupéré dans le HTML de l'ancienne prévisualisation indique `index, follow`. Cela ne permet pas à lui seul de conclure sur l'en-tête HTTP `X-Robots-Tag` ; cet en-tête doit être contrôlé séparément avant toute validation.
+- Conséquence : aucun test Lighthouse de la nouvelle branche n'est lancé, afin de ne pas présenter les résultats d'un ancien déploiement comme ceux des modifications récentes.
+
+## Action requise pour le prochain jalon
+
+Créer/activer une prévisualisation Cloudflare Pages de la branche `agentic-browsing-preview-20261213` dans le projet isolé, en conservant le domaine `pages.dev`, sans domaine personnalisé et sans toucher au domaine public, au DNS ou à `main`. Après obtention de son URL effective, refaire les vérifications HTTP (HTML, `X-Robots-Tag`, `llms.txt`, ARD), puis Lighthouse.
