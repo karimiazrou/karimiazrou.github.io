@@ -89,3 +89,20 @@ Décision QA :
 - Ne pas modifier automatiquement les titres/meta descriptions sur la base de seuils génériques : valider d'abord les formulations SEO et la marque.
 - Avant mise en production, faire un crawl exhaustif et refaire les mesures Lighthouse avec une méthode gratuite/solde disponible, sans autoriser de dépense automatique.
 - La prévisualisation reste séparée de `main`, du domaine officiel et du DNS.
+
+
+## Harmonisation des liens internes — 14 décembre 2026
+
+Objectif : éliminer les redirections HTTP 308 évitables en pointant directement vers les URL canoniques avec slash final.
+
+- Fichiers HTML contrôlés et corrigés : 39.
+- Liens internes de pages réécrits vers leur route canonique : 2 105.
+- Périmètre : attributs `href` internes dont la route correspond exactement à une page/directory existante dans l'arborescence du site.
+- Exclusions : liens externes, ancres, paramètres de requête, ressources statiques, fichiers `.html`, manifests et endpoint `.well-known`.
+- Vérification statique après correction : 39 fichiers relus ; aucune occurrence restante des routes de pages internes ciblées sans slash final.
+- Vérification live de la prévisualisation : accueil, `/services/climatisation/`, `/realisations/vrf-palace/` et `/contact/` répondent tous HTTP 200.
+- Les métadonnées des pages inspectées conservent `noindex, nofollow, noarchive`.
+- SHA final de la branche preview : `78a8c7edcf75d93cbb4727bcdc8f82806ff91650`.
+- SHA de `main` après opération : `112f77ee8c602787e3bf2105cc938ce38ba5bc71` (inchangé).
+
+Limite : la vérification live a confirmé les pages canoniques en HTTP 200 ; elle ne constitue pas un nouveau crawl exhaustif ni un test navigateur complet. Aucun achat, changement DNS, déploiement de production ou modification du domaine public n'a été effectué.
