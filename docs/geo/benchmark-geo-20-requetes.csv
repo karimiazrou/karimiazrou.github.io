@@ -1,0 +1,21 @@
+id,requete,intention,page_cible,priorite,plateformes,frequence
+1,"maintenance climatisation Marrakech",service local,/maintenance/,haute,"ChatGPT Search;Perplexity;Gemini",mensuelle
+2,"contrat maintenance VRV Marrakech",commerciale B2B,/maintenance/,haute,"ChatGPT Search;Perplexity;Gemini",mensuelle
+3,"entretien climatisation hôtel",informationnelle B2B,/maintenance/,haute,"ChatGPT Search;Perplexity;Gemini",mensuelle
+4,"maintenance technique riad Marrakech",commerciale B2B,/maintenance/,haute,"ChatGPT Search;Perplexity;Gemini",mensuelle
+5,"maintenance HVAC hôtel",commerciale B2B,/maintenance/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+6,"maintenance chambres froides hôtel",commerciale B2B,/chambre-froide-marrakech/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+7,"installation VRV Marrakech",commerciale,/services/climatisation/,haute,"ChatGPT Search;Perplexity;Gemini",mensuelle
+8,"climatisation villa Marrakech",commerciale,/climatisation-marrakech/,haute,"ChatGPT Search;Perplexity;Gemini",mensuelle
+9,"climatisation gainable Marrakech",comparative,/services/climatisation/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+10,"dépannage climatisation Marrakech",transactionnelle,/contact/,haute,"ChatGPT Search;Perplexity;Gemini",mensuelle
+11,"réparation VRV Marrakech",transactionnelle,/contact/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+12,"dépannage chambre froide Marrakech",transactionnelle,/chambre-froide-marrakech/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+13,"installation chambre froide Marrakech",commerciale,/chambre-froide-marrakech/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+14,"maintenance froid commercial Marrakech",commerciale,/maintenance/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+15,"installation solaire Marrakech",commerciale,/panneaux-solaires-marrakech/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+16,"maintenance photovoltaïque Marrakech",commerciale,/panneaux-solaires-marrakech/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+17,"électricité bâtiment Marrakech",commerciale,/electricite-marrakech/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+18,"GTB bâtiment Marrakech",commerciale,/services/cvc-intelligent/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+19,"entreprise multiservices Marrakech",marque et catégorie,/a-propos/,moyenne,"ChatGPT Search;Perplexity;Gemini",mensuelle
+20,"prestataire maintenance hôtel Marrakech",commerciale B2B,/maintenance/,haute,"ChatGPT Search;Perplexity;Gemini",mensuelle
