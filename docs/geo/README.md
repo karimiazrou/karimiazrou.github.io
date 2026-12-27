@@ -6,11 +6,15 @@
 **Périmètre :** documentation GEO/AEO, réponses métier, proposition de données structurées et protocole de mesure. Aucun changement de production, DNS, Cloudflare ou réseaux sociaux.
 
 ## Livrables
-- `docs/geo/schema-localbusiness.json` : proposition JSON-LD prudente ; validité syntaxique vérifiée, validation sémantique encore requise.
+- `docs/geo/schema-localbusiness.json` : complément de propriétés pour l'entité existante `#business`, pas une seconde entité à injecter séparément.
 - `docs/geo/reponses-citables.md` : cinq réponses métier à faire valider avant intégration.
 - `docs/geo/benchmark-geo-20-requetes.csv` : 20 requêtes avec intention, page cible et cadence de contrôle.
 - `docs/geo/checklist-validation.md` : garde-fous exactitude, données, crawl, SXO, GEO et publication.
-- Le `llms.txt` déjà présent sur la branche de prévisualisation est conservé : il est plus complet et contient les parcours de services et coordonnées. Il n'est pas remplacé par ce pack.
+- Le `llms.txt` déjà présent sur la branche de prévisualisation est conservé : il est plus complet et contient les parcours de services et coordonnées.
+
+## Intégration des données structurées
+La page d'accueil et les pages de service possèdent déjà un graphe JSON-LD avec l'entité `https://dr-multiservices.com/#business`. Ne pas ajouter un deuxième bloc indépendant `LocalBusiness`. Après validation, fusionner uniquement les propriétés confirmées dans le nœud existant, puis contrôler toutes les pages pour éviter les divergences.
+Les propriétés sensibles ou incertaines (code postal, coordonnées GPS, horaires, identifiants, dates, avis, prix, effectifs, astreinte) ne sont pas proposées ici. Le fichier reprend les types d'entité déjà présents dans le graphe de la prévisualisation ; leur pertinence doit être validée avant intégration.
 
 ## Principes
 Aucun faux avis, témoignage, classement, certification, référence client, chiffre de performance, garantie, délai, effectif ou astreinte non prouvés. Les prestations restent « sur devis ». Les fréquences de maintenance dépendent des équipements, des prescriptions fabricants, de l'usage et du contrat. L'expérience du dirigeant ne devient pas l'ancienneté juridique de l'entreprise.
